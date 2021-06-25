@@ -15,7 +15,7 @@ Go to the Dice Bag screen (right most icon in the toolbar).
 Tap the "+" button. After a short delay, the app should list the dice that are tuned on and within Bluetooth range.
 
 Select one or more dice that you want to connect to.
-You don't need to do this every time your run the app,
+You do not need to do this every time your run the app,
 once a die is added to your dice bag the app will automatically try to reconnect to it.
 
 If no die appears, please do the following checks:
@@ -26,7 +26,7 @@ If no die appears, please do the following checks:
 
 # Customizing your dice
 
-The app comes with a number of predefined lighting patterns.
+The app comes with several predefined lighting patterns.
 You may start to use them right away or create new ones.
 
 ## Home screen
@@ -44,10 +44,10 @@ A profile defines when and how a dice will light up. It is made of a list of rul
 Each rule has a condition (the "If" block) and a series of actions (the "Then" blocks).
 
 A condition describes when to apply the associated series of actions.
-For example the condition can be "The die is picked up" or "The die roll is less than 3".
+For example, the condition can be "The die is picked up" or "The die roll is less than 3".
 
 Each action will either trigger a lighting pattern or an audio clip.
-Optionally for lighting patterns, you may specific on which face the lighting pattern should play
+Optionally for lighting patterns, you may specify on which face the lighting pattern should play
 and how many times it will do so.
 
 ## Patterns screen
@@ -55,7 +55,7 @@ and how many times it will do so.
 From this screen you can add, edit and delete patterns.
 
 A lighting pattern defines how your dice LEDs will light up.
-There are different types of patterns, each type having its own set of parameters.
+There are several types of patterns, each type having its own set of parameters.
 
 Tap on a pattern to edit it, or on the "+" button to create a new one.
 
@@ -96,7 +96,7 @@ Tap on a preset to edit it, or on the "+" button to create a new one.
 
 A preset is made up of a list of individual "die - profile" pairings.
 
-Note: the home screen also list presets, tapping one will activate it.
+Note: the home screen also lists presets, tapping one will activate it.
 
 # Menu
 

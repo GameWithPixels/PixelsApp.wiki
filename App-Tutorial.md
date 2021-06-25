@@ -50,7 +50,7 @@ Each action will either trigger a lighting pattern or an audio clip.
 Optionally for lighting patterns, you may specific on which face the lighting pattern should play
 and how many times it will do so.
 
-# Patterns screen
+## Patterns screen
 
 From this screen you can add, edit and delete patterns.
 
@@ -59,33 +59,33 @@ There are different types of patterns, each type having its own set of parameter
 
 Tap on a pattern to edit it, or on the "+" button to create a new one.
 
-# Preview
+### Preview
 
 Try out the pattern on your die by tapping the Play button and selecting your die.
 
-Note: this remove the active profile on the die.
+Note: this removes the active profile on the die.
 
-## Simple Flashes
-
-TBD
-
-## Colorful Rainbow
+### Simple Flashes
 
 TBD
 
-## RGB Pattern
+### Colorful Rainbow
 
 TBD
 
-## Gradient Pattern
+### RGB Pattern
 
 TBD
 
-## Simple Gradient
+### Gradient Pattern
 
 TBD
 
-# Presets
+### Simple Gradient
+
+TBD
+
+## Presets
 
 From this screen you can add, edit and delete presets.
 Presets allow you to quickly activate profiles on your dice.

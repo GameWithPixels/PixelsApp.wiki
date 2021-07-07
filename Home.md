@@ -1,3 +1,3 @@
 Welcome to the PixelsApp wiki!
 
-App tutorial [here](App-Tutorial).
+App guide [here](Pixels-App-Guide).

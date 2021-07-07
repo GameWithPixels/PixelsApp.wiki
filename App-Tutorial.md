@@ -1,4 +1,22 @@
-# General
+#### Table Of Contents
+
+[Get Started](#get-started)  
+[Connecting To Your Dice](#connecting-to-your-dice)  
+[Customizing Your Dice](#customizing-your-dice)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Home Screen](#home-screen)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Profiles Screen](#profiles-screen)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Profile](#profile)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Rule](#rule)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Patterns Screen](#patterns-screen)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Previewing On Die](#previewing-on-die)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Lighting Pattern Types](#lighting-pattern-types)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Presets Screen](#presets-screen)  
+[Menu](#menu)  
+[Thesaurus](#thesaurus)  
+
+***
+
+# Get Started
 
 The official Pixels app that lets you connect to your Pixels electronic dice.
 
@@ -9,7 +27,7 @@ The app has a toolbar on the bottom that gives you access to the most used featu
 IMAGE
 _[Home screen with menu button and toolbar pointed out by orange arrows]_
 
-# Connecting to your dice
+# Connecting To Your Dice
 
 Go to the Dice Bag screen (right most icon in the toolbar). Be sure to have Bluetooth turned on and give permission to the app to use it. This can be found in your device settings.
 
@@ -29,15 +47,15 @@ If no die appears, please check the following:
 - Die is charged and out of the case (rolling it should light it up)
 - Die is nearby your phone
 
-# Customizing your dice
+# Customizing Your Dice
 
 The app comes with several predefined lighting patterns. You may start to use them right away or create new ones.
 
-## Home screen
+## Home Screen
 
 To activate an existing profile on your dice, go to the Home screen and tap on a profile. Then select the dice for which you want to activate the profile.
 
-## Profiles screen
+## Profiles Screen
 
 From this screen you can add, edit, and delete profiles.
 
@@ -69,7 +87,7 @@ _[Edit Rule screen showing a condition and 2 actions]_
 
 Each action will either play a lighting pattern or an audio clip. Optionally for lighting patterns, you may specify on which face the lighting pattern should play and how many times it will do so.
 
-## Patterns screen
+## Patterns Screen
 
 From this screen you can add, edit, and delete lighting patterns.
 
@@ -82,7 +100,7 @@ Tap on a pattern to edit it, or on the "+" button to create a new one.
 
 To reveal more options such as duplicate or delete a pattern, tap on the expand button located on the right side of the pattern's name.
 
-### Preview
+### Previewing On Die
 
 Try out the pattern on your die by tapping the Play button and selecting your die.
 
@@ -91,7 +109,7 @@ _[Preview button made of a triangle play shape and a faint die outline]_
 
 _Note: previewing a pattern will replace the active profile on the die._
 
-### Lighting pattern types
+### Lighting Pattern Types
 
 #### Simple Flashes
 
@@ -144,7 +162,7 @@ _[Available options for Gradient LED Pattern lighting pattern type]_
 - Gradient: list of custom selected colors that will be played one after another
 - Override color based on face: the color will depend on the face that is up
 
-## Presets
+## Presets Screen
 
 From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die - profile" pairings.
 

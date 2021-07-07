@@ -60,7 +60,7 @@ The app comes with several predefined lighting patterns. You may start to use th
 
 To activate an existing profile on your dice, go to the Home screen and tap on a profile. Then select the dice for which you want to activate the profile.
 
-The Home screen also let you activate presets, which are described later in the documentation.
+The Home screen will also let you activate presets, which are described later in the documentation.
 
 ## Profiles Screen
 

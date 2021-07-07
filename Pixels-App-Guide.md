@@ -23,7 +23,7 @@
 
 The official Pixels app that lets you connect to your Pixels electronic dice.
 
-You may download the app for iPhone on the Apple [App Store](https://apps.apple.com/us/app/pixels-the-electronic-dice/id1532993928) and the .apk file for Android phones from the GitHub's releases [page)(https://github.com/GameWithPixels/PixelsApp/releases) (eventually we will publish it on the Play Store).
+You may download the app for iPhone on the Apple [App Store](https://apps.apple.com/us/app/pixels-the-electronic-dice/id1532993928) and the .apk file for Android phones from the GitHub's releases [page](https://github.com/GameWithPixels/PixelsApp/releases) (eventually we will publish it on the Play Store).
 
 The app has a toolbar on the bottom that gives you access to the most used features. Some extra functionality is available from the menu button located on the top left corner.
 

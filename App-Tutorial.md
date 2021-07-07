@@ -1,16 +1,19 @@
 #### Table Of Contents
 
 [Get Started](#get-started)  
-[Connecting To Your Dice](#connecting-to-your-dice)  
-[Customizing Your Dice](#customizing-your-dice)  
+[Connect To Your Dice](#connect-to-your-dice)  
+[Customize Your Dice](#customize-your-dice)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Home Screen](#home-screen)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Profiles Screen](#profiles-screen)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Profile](#profile)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Rule](#rule)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Profile](#edit-a-profile)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Rule](#edit-a-rule)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Activate A Profile](#activate-a-profile)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Patterns Screen](#patterns-screen)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Previewing On Die](#previewing-on-die)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Lighting Pattern Types](#lighting-pattern-types)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Presets Screen](#presets-screen)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Preset](#edit-a-preset)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Activate A Preset](#activate-a-preset)  
 [Menu](#menu)  
 [Thesaurus](#thesaurus)  
 
@@ -28,7 +31,7 @@ The app has a toolbar on the bottom that gives you access to the most used featu
 
 _Home screen with menu button and toolbar pointed out by orange arrows._
 
-# Connecting To Your Dice
+# Connect To Your Dice
 
 Go to the Dice Bag screen (right most icon in the toolbar). Be sure to have Bluetooth turned on and give permission to the app to use it. This can be found in your device settings.
 
@@ -49,13 +52,15 @@ If no die appears, please check the following:
 - Die is charged and out of the case (rolling it should light it up)
 - Die is nearby your phone
 
-# Customizing Your Dice
+# Customize Your Dice
 
 The app comes with several predefined lighting patterns. You may start to use them right away or create new ones.
 
 ## Home Screen
 
 To activate an existing profile on your dice, go to the Home screen and tap on a profile. Then select the dice for which you want to activate the profile.
+
+The Home screen also let you activate presets, which are described later in the documentation.
 
 ## Profiles Screen
 
@@ -73,17 +78,29 @@ To reveal more options such as duplicate or delete a profile, tap on the expand 
 
 _Expanded profile showing more options, with the expand button pointed out by orange arrows_
 
-### Profile
+### Edit A Profile
 
 A profile defines when and how a dice will light up. It is made of a series of rules. Each rule has a condition (the "When" block) and a series of actions (the "Then" and "And" blocks).
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profile-screen.png" alt="Profile editing screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profile-editing-screen.png" alt="Profile editing screen" width="300"/>
 
-_Profile screen showing an activate button and a list of rules with a condition and one or more actions._
+_Profile editing screen showing an activate button and a list of rules with a condition and one or more actions._
 
 Any time a rule's condition is met, the die will activate the corresponding actions. If multiple rules have their condition met by the same event (example: roll is equal to 20), the die will only activate the actions for the highest rule in the list.
 
-### Rule
+Tap on the profile's name or description to edit them.
+
+Tap on the "+" button to create a new rule.
+
+To save your changes, tap on the check mark at the top right corner of the screen.
+
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-save-button.png" alt="Save button" width="100"/>
+
+_Save button made of a check mark in a round shape._
+
+To go back to the Profiles screen without saving, tap on the arrow at the top left corner of the screen.
+
+### Edit A Rule
 
 A condition describing when to activate the associated series of actions. For example, the condition can be "die is picked up" or "die roll is less than 3".
 
@@ -92,6 +109,16 @@ A condition describing when to activate the associated series of actions. For ex
 _Edit Rule screen showing a condition and 2 actions._
 
 Each action will either play a lighting pattern or an audio clip. Optionally for lighting patterns, you may specify on which face the lighting pattern should play and how many times it will do so.
+
+To save your changes, tap on the check mark at the top right corner of the screen.
+
+To go back to the Profile screen without saving, tap on the arrow at the top left corner of the screen.
+
+### Activate A Profile
+
+To activate a profile on a die, go to the home screen, tap on a profile and select a die.
+
+_Note: after modifying a profile on the app, you will need to re-activate it on your dice to synchronize the changes._
 
 ## Patterns Screen
 
@@ -177,7 +204,7 @@ _Available options for Gradient LED Pattern lighting pattern type._
 
 ## Presets Screen
 
-From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die - profile" pairings.
+From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die / profile" pairings.
 
 This is particularly useful for changing the profiles of multiple dice at once.
 
@@ -189,7 +216,31 @@ Tap on a preset to edit it, or on the "+" button to create a new one.
 
 To reveal more options such as duplicate or delete a preset, tap on the expand button located on the right side of the preset's name.
 
-_Note: the home screen also lists presets, tapping on one will ask to activate it._
+## Edit A Preset
+
+Tap on the preset's name or description to edit them.
+
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-preset-editing-screen.png" alt="Preset editing screen" width="300"/>
+
+_Preset editing screen showing a list of "die / profile" items and "+" button._
+
+Tap on any die name or profile name to change them, or on the "x" button to remove a line.
+
+Tap the "+" button to add a new "die / profile" line.
+
+To save your changes, tap on the check mark at the top right corner of the screen.
+
+To go back to the Presets screen without saving, tap on the arrow at the top left corner of the screen.
+
+## Activate A Preset
+
+To activate a preset, go to the home screen and tap on a preset.
+
+The preset will display a red wired rendering for any die it cannot connect to:
+
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-missing-die.png" alt="Missing die rendering" width="100"/>
+
+_Red wireframe 3D rendering of a D20._
 
 # Menu
 

@@ -1,137 +1,225 @@
 # General
 
-The official app that lets you connect to your Pixels electronic dice.
+The official Pixels app that lets you connect to your Pixels electronic dice.
 
-Download app for iOS [here](https://apps.apple.com/us/app/pixels-the-electronic-dice/id1532993928).
-Android app coming soon.
+You may download the app for iPhone on the Apple [App Store](https://apps.apple.com/us/app/pixels-the-electronic-dice/id1532993928) and the .apk file for Android phones from the GitHub's release page (eventually we will publish it on the Play Store).
 
-The app has a toolbar on the bottom that gives you access to the most used features.
-Some more rarely used features are accessible from the hamburger menu on the top left corner.
+The app has a toolbar on the bottom that gives you access to the most used features. Some extra functionality is available from the menu button located on the top left corner.
+
+IMAGE
+_[Home screen with menu button and toolbar pointed out by orange arrows]_
 
 # Connecting to your dice
 
-Go to the Dice Bag screen (right most icon in the toolbar).
+Go to the Dice Bag screen (right most icon in the toolbar). Be sure to have Bluetooth turned on and give permission to the app to use it. This can be found in your device settings.
 
-Tap the "+" button. After a short delay, the app should list the dice that are tuned on and within Bluetooth range.
+_Note: on Android it will ask permission to access your location, this is a required permission to scan for Bluetooth devices. The Pixels app is not using your location in any way._
 
-Select one or more dice that you want to connect to.
-You do not need to do this every time your run the app,
-once a die is added to your dice bag the app will automatically try to reconnect to it.
+Tap the "+" button located on the bottom right of the screen. The app will use Bluetooth to scan and find any dice that are turned on and within range. After a short delay, the available dice will appear on this screen.
 
-If no die appears, please do the following checks:
-* Die is charged and out of the case (rolling it should light it up)
-* Die is nearby your phone
-* Bluetooth is turned on in your phone settings
-* You have given permission to the app to use Bluetooth
+Select one or more dice that you want to connect to and tap on "Pair Selected Dice". You do not need to do this every time your run the app, once a die is added to your dice bag the app will connect to it automatically.
+
+IMAGE
+_[Scanning screen showing a list of 3 dice with the first one selected and a button at the bottom to pair the selected dice]_
+
+If no die appears, please check the following:
+
+- Bluetooth is turned on in your phone settings
+- You have given permission to the app to use Bluetooth on iOS and to access the device's location on Android
+- Die is charged and out of the case (rolling it should light it up)
+- Die is nearby your phone
 
 # Customizing your dice
 
-The app comes with several predefined lighting patterns.
-You may start to use them right away or create new ones.
+The app comes with several predefined lighting patterns. You may start to use them right away or create new ones.
 
 ## Home screen
 
-To try an existing profile on your dice, go to the Home screen
-and tap on a profile. Then select the dice for which you want to activate the profile.
+To activate an existing profile on your dice, go to the Home screen and tap on a profile. Then select the dice for which you want to activate the profile.
 
 ## Profiles screen
 
-From this screen you can add, edit and delete profiles.
+From this screen you can add, edit, and delete profiles.
+
+IMAGE
+_[Profiles screen showing a list of 3 different profiles with their name, description and a 3D rendering of a die showing the lighting patterns]_
 
 Tap on a profile to edit it, or on the "+" button to create a new one.
 
-A profile defines when and how a dice will light up. It is made of a list of rules.
-Each rule has a condition (the "If" block) and a series of actions (the "Then" blocks).
+To reveal more options such as duplicate or delete a profile, tap on the expand button located on the right side of the profile's name.
 
-A condition describes when to apply the associated series of actions.
-For example, the condition can be "The die is picked up" or "The die roll is less than 3".
+IMAGE
+_[Expanded profile item showing more options, with the expand button pointed out by orange arrows]_
 
-Each action will either trigger a lighting pattern or an audio clip.
-Optionally for lighting patterns, you may specify on which face the lighting pattern should play
-and how many times it will do so.
+### Profile
+
+A profile defines when and how a dice will light up. It is made of a series of rules. Each rule has a condition (the "When" block) and a series of actions (the "Then" and "And" blocks).
+
+IMAGE
+_[Profile screen showing an Activate button and a list of rules with a condition and one or more actions]_
+
+Any time a rule's condition is met, the die will activate the corresponding actions. If multiple rules have their condition met by the same event (example: roll is equal to 20), the die will only activate the actions for the highest rule in the list.
+
+### Rule
+
+A condition describing when to activate the associated series of actions. For example, the condition can be "die is picked up" or "die roll is less than 3".
+
+IMAGE
+_[Edit Rule screen showing a condition and 2 actions]_
+
+Each action will either play a lighting pattern or an audio clip. Optionally for lighting patterns, you may specify on which face the lighting pattern should play and how many times it will do so.
 
 ## Patterns screen
 
-From this screen you can add, edit and delete patterns.
+From this screen you can add, edit, and delete lighting patterns.
 
-A lighting pattern defines how your dice LEDs will light up.
-There are several types of patterns, each type having its own set of parameters.
+A lighting pattern defines how your dice LEDs will light up. There are several types of patterns, each type having its own set of parameters. You can have the die light up with any combination of colors.
+
+IMAGE
+_[Lighting Patterns screen showing a 2 columns list of lighting patterns with their names and a 3D rendering of a die showing the pattern]_
 
 Tap on a pattern to edit it, or on the "+" button to create a new one.
+
+To reveal more options such as duplicate or delete a pattern, tap on the expand button located on the right side of the pattern's name.
 
 ### Preview
 
 Try out the pattern on your die by tapping the Play button and selecting your die.
 
-Note: this removes the active profile on the die.
+IMAGE
+_[Preview button made of a triangle play shape and a faint die outline]_
 
-### Simple Flashes
+_Note: previewing a pattern will replace the active profile on the die._
 
-TBD
+### Lighting pattern types
 
-### Colorful Rainbow
+#### Simple Flashes
 
-TBD
+IMAGE
+_[Available options for Simple Flashes lighting pattern type]_
 
-### RGB Pattern
+- Duration: number of seconds the effect will play
+- Face Mask: the numbers that will light up
+- Color: color of the flashes
+- Override color based on face: the color will depend on the face that is up
+- Repeat Count: number of times to make it flash
+- Fading Sharpness: low value will make the LEDs transition quickly from off to lit up, high value will make them light up slowly
 
-TBD
+#### Colorful Rainbow
 
-### Gradient Pattern
+IMAGE
+_[Available options for Colorful Rainbow lighting pattern type]_
 
-TBD
+- Duration: number of seconds the effect will play
+- Face Mask: the numbers that will light up
+- Repeat Count: number of rainbow cycles
+- Fading Sharpness: low value will make the LEDs transition quickly from off to lit up, high value will make them light up slowly
+- Traveling order: makes the rainbow to start with a different color on each LED
 
-### Simple Gradient
+#### Simple Gradient
 
-TBD
+IMAGE
+_[Available options for Simple Gradient lighting pattern type]_
+
+- Duration: number of seconds the effect will play
+- Face Mask: the numbers that will light up
+- Gradient: list of custom selected colors that will be played one after another
+
+#### Color LED Pattern
+
+IMAGE
+_[Available options for Color LED Pattern lighting pattern type]_
+
+- Duration: number of seconds the effect will play
+- LED Pattern: visual description of how to light up each individual LED over time (each line of the image shows the color of a LED over time)
+- Traveling Order: makes the LED pattern to start at a different position on each LED
+
+#### Gradient LED Pattern
+
+IMAGE
+_[Available options for Gradient LED Pattern lighting pattern type]_
+
+- Duration: number of seconds the effect will play
+- LED Pattern: visual description of the brightness for each individual LED over time (each line of the image shows the brightness of a LED over time)
+- Gradient: list of custom selected colors that will be played one after another
+- Override color based on face: the color will depend on the face that is up
 
 ## Presets
 
-From this screen you can add, edit and delete presets.
-Presets allow you to quickly activate profiles on your dice.
+From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die - profile" pairings.
 
 This is particularly useful for changing the profiles of multiple dice at once.
 
+IMAGE
+_[Presets screen showing a list of 2 different presets with their name, description and a 3D rendering of the dice showing the lighting patterns]_
+
 Tap on a preset to edit it, or on the "+" button to create a new one.
 
-A preset is made up of a list of individual "die - profile" pairings.
+To reveal more options such as duplicate or delete a preset, tap on the expand button located on the right side of the preset's name.
 
-Note: the home screen also lists presets, tapping one will activate it.
+_Note: the home screen also lists presets, tapping on one will ask to activate it._
 
 # Menu
 
+IMAGE
+_[Menu showing a list of options such as LED Pattern and Audio Clips. The app version is displayed at the bottom]_
+
+The menu gives access to a few more options. The app version is also shown at the bottom right corner.
+
 ## LED Patterns
 
-From this screen you can add, edit and delete LED patterns.
+From this screen you can add, edit, and delete LED patterns.
 
-You can import LES patterns from an image, with each line of the image
-showing how the corresponding LED will light up over time.
+You can import LES patterns from an image, with each line of the image showing how the corresponding LED will light up over time.
 
 The image needs to be in PNG format, have no more than 20 pixels in height and 2000 pixels in width.
 
 ## Audio Clips
 
-From this screen you can add and delete Audio Clips.
+From this screen you can add, delete and listen to Audio Clips.
 
-You can import your own sends as Audio Clips. Support format are Wave and Mp3.
+You can import your own files, supported format are Wave, Mp3  and Ogg Vorbis.
 
-## Default Rules
+_Note: to hear audio be sure that your phone is not on silent mode._
 
-??
+## Import JSON Patterns
 
-## JSON Patterns
+This lets you import your own lighting patterns from a JSON file. This is only for people who are familiar with both the JSON format and the data structure of lighting patterns.
 
-TBD
+## Export Logs
+
+Use this option whenever you encounter a problem that you want to report to the developers. It will ask you to save a zip file with all the recent logs from the app. Please attached this zip file to your bug report.
+
+## Restore Default Settings
+
+Restore the app to its original settings. All modifications to profiles, patterns, presets, etc. will be lost!
 
 # Thesaurus
 
-* Dice Bag
-* Pattern
-  * Simple Gradient
-  * LED/RGB Pattern
-  * Gradient Pattern
-* Profile
-  * Rule
-  * Action
-  * Audio clip
-* Preset
+* Dice Bag:  
+  _All dice paired with the application._
+
+  * Lighting Pattern:  
+    _Description of how the dice LED should light up._
+
+    * Simple Gradient:  
+      _Custom list of colors that will be played one after the other._
+
+    * Color and Gradient LED Pattern:  
+      _Images used to describe how each LED will light up over time. Each line represents a LED._
+
+* Profile:  
+  _A list of rules._
+
+  * Rule:  
+    _A condition with a list of actions._
+    _The condition describes for which event the actions should be triggered._
+
+  * Action:  
+    _A lighting pattern or an audio clip to play._
+
+  * Audio clip:  
+    _A sound played by the app._
+
+* Preset:  
+  _A list of pairings between dice and profiles._

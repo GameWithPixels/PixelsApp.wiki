@@ -24,8 +24,9 @@ You may download the app for iPhone on the Apple [App Store](https://apps.apple.
 
 The app has a toolbar on the bottom that gives you access to the most used features. Some extra functionality is available from the menu button located on the top left corner.
 
-IMAGE
-_[Home screen with menu button and toolbar pointed out by orange arrows]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-highlighted-menu-and-toolbar.png" alt="Home screen" width="300"/>
+
+_Home screen with menu button and toolbar pointed out by orange arrows._
 
 # Connecting To Your Dice
 
@@ -37,8 +38,9 @@ Tap the "+" button located on the bottom right of the screen. The app will use B
 
 Select one or more dice that you want to connect to and tap on "Pair Selected Dice". You do not need to do this every time your run the app, once a die is added to your dice bag the app will connect to it automatically.
 
-IMAGE
-_[Scanning screen showing a list of 3 dice with the first one selected and a button at the bottom to pair the selected dice]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-scanning-screen.png" alt="Scanning screen" width="300"/>
+
+_Scanning screen showing a list of 3 dice with the first one selected and a button at the bottom to pair the selected dice._
 
 If no die appears, please check the following:
 
@@ -59,22 +61,25 @@ To activate an existing profile on your dice, go to the Home screen and tap on a
 
 From this screen you can add, edit, and delete profiles.
 
-IMAGE
-_[Profiles screen showing a list of 3 different profiles with their name, description and a 3D rendering of a die showing the lighting patterns]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profiles-screen.png" alt="Profiles screen" width="300"/>
+
+_Profiles screen showing a list of 3 different profiles with their name, description and a 3D rendering of a die showing the lighting patterns._
 
 Tap on a profile to edit it, or on the "+" button to create a new one.
 
 To reveal more options such as duplicate or delete a profile, tap on the expand button located on the right side of the profile's name.
 
-IMAGE
-_[Expanded profile item showing more options, with the expand button pointed out by orange arrows]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profiles-expandable-menu.png" alt="Expanded profile" width="300"/>
+
+_Expanded profile showing more options, with the expand button pointed out by orange arrows_
 
 ### Profile
 
 A profile defines when and how a dice will light up. It is made of a series of rules. Each rule has a condition (the "When" block) and a series of actions (the "Then" and "And" blocks).
 
-IMAGE
-_[Profile screen showing an Activate button and a list of rules with a condition and one or more actions]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profile-screen.png" alt="Profile editing screen" width="300"/>
+
+_Profile screen showing an activate button and a list of rules with a condition and one or more actions._
 
 Any time a rule's condition is met, the die will activate the corresponding actions. If multiple rules have their condition met by the same event (example: roll is equal to 20), the die will only activate the actions for the highest rule in the list.
 
@@ -82,8 +87,9 @@ Any time a rule's condition is met, the die will activate the corresponding acti
 
 A condition describing when to activate the associated series of actions. For example, the condition can be "die is picked up" or "die roll is less than 3".
 
-IMAGE
-_[Edit Rule screen showing a condition and 2 actions]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-edit-rule-screen.png" alt="Rule editing screen" width="300"/>
+
+_Edit Rule screen showing a condition and 2 actions._
 
 Each action will either play a lighting pattern or an audio clip. Optionally for lighting patterns, you may specify on which face the lighting pattern should play and how many times it will do so.
 
@@ -93,8 +99,9 @@ From this screen you can add, edit, and delete lighting patterns.
 
 A lighting pattern defines how your dice LEDs will light up. There are several types of patterns, each type having its own set of parameters. You can have the die light up with any combination of colors.
 
-IMAGE
-_[Lighting Patterns screen showing a 2 columns list of lighting patterns with their names and a 3D rendering of a die showing the pattern]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-lighting-patterns-screen.png" alt="Lighting Patterns screen" width="300"/>
+
+_Lighting Patterns screen showing a 2 columns list of lighting patterns with their names and a 3D rendering of a die showing the pattern._
 
 Tap on a pattern to edit it, or on the "+" button to create a new one.
 
@@ -104,8 +111,9 @@ To reveal more options such as duplicate or delete a pattern, tap on the expand 
 
 Try out the pattern on your die by tapping the Play button and selecting your die.
 
-IMAGE
-_[Preview button made of a triangle play shape and a faint die outline]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-preview-button.jpg" alt="Preview button" width="100"/>
+
+_Preview button made of a triangle play shape and a faint die outline._
 
 _Note: previewing a pattern will replace the active profile on the die._
 
@@ -113,8 +121,9 @@ _Note: previewing a pattern will replace the active profile on the die._
 
 #### Simple Flashes
 
-IMAGE
-_[Available options for Simple Flashes lighting pattern type]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-simple-flashes-options.png" alt="Simple Flashes options" width="300"/>
+
+_Available options for Simple Flashes lighting pattern type._
 
 - Duration: number of seconds the effect will play
 - Face Mask: the numbers that will light up
@@ -125,8 +134,9 @@ _[Available options for Simple Flashes lighting pattern type]_
 
 #### Colorful Rainbow
 
-IMAGE
-_[Available options for Colorful Rainbow lighting pattern type]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-colorful-rainbow-options.png" alt="Colorful Rainbow options" width="300"/>
+
+_Available options for Colorful Rainbow lighting pattern type._
 
 - Duration: number of seconds the effect will play
 - Face Mask: the numbers that will light up
@@ -136,8 +146,9 @@ _[Available options for Colorful Rainbow lighting pattern type]_
 
 #### Simple Gradient
 
-IMAGE
-_[Available options for Simple Gradient lighting pattern type]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-simple-gradient-options.png" alt="Simple Gradient options" width="300"/>
+
+_Available options for Simple Gradient lighting pattern type._
 
 - Duration: number of seconds the effect will play
 - Face Mask: the numbers that will light up
@@ -145,8 +156,9 @@ _[Available options for Simple Gradient lighting pattern type]_
 
 #### Color LED Pattern
 
-IMAGE
-_[Available options for Color LED Pattern lighting pattern type]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-color-led-pattern-options.png" alt="Color LED Pattern options" width="300"/>
+
+_Available options for Color LED Pattern lighting pattern type._
 
 - Duration: number of seconds the effect will play
 - LED Pattern: visual description of how to light up each individual LED over time (each line of the image shows the color of a LED over time)
@@ -154,8 +166,9 @@ _[Available options for Color LED Pattern lighting pattern type]_
 
 #### Gradient LED Pattern
 
-IMAGE
-_[Available options for Gradient LED Pattern lighting pattern type]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-gradient-led-pattern-options.png" alt="Gradient LED Pattern options" width="300"/>
+
+_Available options for Gradient LED Pattern lighting pattern type._
 
 - Duration: number of seconds the effect will play
 - LED Pattern: visual description of the brightness for each individual LED over time (each line of the image shows the brightness of a LED over time)
@@ -168,8 +181,9 @@ From this screen you can add, edit, and delete presets. Presets allow you to qui
 
 This is particularly useful for changing the profiles of multiple dice at once.
 
-IMAGE
-_[Presets screen showing a list of 2 different presets with their name, description and a 3D rendering of the dice showing the lighting patterns]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-presets-screen.png" alt="Presets screen" width="300"/>
+
+_Presets screen showing a list of 2 different presets with their name, description and a 3D rendering of the dice showing the lighting patterns._
 
 Tap on a preset to edit it, or on the "+" button to create a new one.
 
@@ -179,8 +193,9 @@ _Note: the home screen also lists presets, tapping on one will ask to activate i
 
 # Menu
 
-IMAGE
-_[Menu showing a list of options such as LED Pattern and Audio Clips. The app version is displayed at the bottom]_
+<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-hamburger-menu.png" alt="Menu items" width="200"/>
+
+_Menu showing a list of options such as LED Pattern and Audio Clips. The app version is displayed at the bottom._
 
 The menu gives access to a few more options. The app version is also shown at the bottom right corner.
 

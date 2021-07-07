@@ -37,7 +37,7 @@ Go to the Dice Bag screen (right most icon in the toolbar). Be sure to have Blue
 
 _Note: on Android it will ask permission to access your location, this is a required permission to scan for Bluetooth devices. The Pixels app is not using your location in any way._
 
-Tap the "+" button located on the bottom right of the screen. The app will use Bluetooth to scan and find any dice that are turned on and within range. After a short delay, the available dice will appear on this screen.
+Tap the "+" button located on the bottom right of the screen. The app will use Bluetooth to scan and find any dice that are turned on and within range. The available dice not already paired with the app will appear on this screen.
 
 Select one or more dice that you want to connect to and tap on "Pair Selected Dice". You do not need to do this every time your run the app, once a die is added to your dice bag the app will connect to it automatically.
 
@@ -204,7 +204,7 @@ _Available options for Gradient LED Pattern lighting pattern type._
 
 ## Presets Screen
 
-From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die / profile" pairings.
+From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die / profile" associations.
 
 This is particularly useful for changing the profiles of multiple dice at once.
 
@@ -226,7 +226,7 @@ _Preset editing screen showing a list of "die / profile" items and "+" button._
 
 Tap on any die name or profile name to change them, or on the "x" button to remove a line.
 
-Tap the "+" button to add a new "die / profile" line.
+Tap the "+" button to add a new "die / profile" association.
 
 To save your changes, tap on the check mark at the top right corner of the screen.
 
@@ -236,8 +236,7 @@ To go back to the Presets screen without saving, tap on the arrow at the top lef
 
 To activate a preset, go to the home screen and tap on a preset.
 
-The preset will display a red wired rendering for any die it cannot connect to:
-
+The preset will display a red wired rendering for any die it cannot connect to:  
 <img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-missing-die.png" alt="Missing die rendering" width="100"/>
 
 _Red wireframe 3D rendering of a D20._
@@ -306,4 +305,4 @@ Restore the app to its original settings. All modifications to profiles, pattern
     _A sound played by the app._
 
 * Preset:  
-  _A list of pairings between dice and profiles._
+  _A list of associations between dice and profiles._

@@ -86,11 +86,19 @@ A profile defines when and how a dice will light up. It is made of a series of r
 
 _Profile editing screen showing an activate button and a list of rules with a condition and one or more actions._
 
-Any time a rule's condition is met, the die will activate the corresponding actions. If multiple rules have their condition met by the same event (example: roll is equal to 20), the die will only activate the actions for the highest rule in the list.
+Anytime something relevant happens (new orientation detected, the die is picked up, etc.) the die will scan through its list of rules and check if any apply. If it finds a rule with a matching condition, the die will then trigger the corresponding action (or list of actions). Please note that if multiple rules have their condition met by the same event (example: _roll is equal to 20_), the die will only activate the action(s) for the highest rule in the list.
+
+The flowchart below shows the steps to get to the first rule with a condition that matches _roll is equal to 15_.
+
+![Event Flowchart](https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/die-event-flowchart.drawio.svg)
+
+_Note: the last condition is "roll is less or equal to 20" but as the condition above is "roll is greater than 1" it will never get triggered for anything greater than 1._
 
 Tap on the profile's name or description to edit them.
 
 Tap on the "+" button to create a new rule.
+
+To reveal more options such as move up or down, duplicate or delete a rule, tap on the expand button located on the right side of the rule item.
 
 To save your changes, tap on the check mark at the top right corner of the screen.
 

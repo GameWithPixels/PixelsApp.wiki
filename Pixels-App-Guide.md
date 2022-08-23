@@ -27,7 +27,7 @@ You may download the app for iPhone on the Apple [App Store](https://apps.apple.
 
 The app has a toolbar on the bottom that gives you access to the most used features. Some extra functionality is available from the menu button located on the top left corner.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-highlighted-menu-and-toolbar.png" alt="Home screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-highlighted-menu-and-toolbar.png" alt="Home screen" width="300"/>
 
 _Home screen with menu button and toolbar pointed out by orange arrows._
 
@@ -41,7 +41,7 @@ Tap the "+" button located on the bottom right of the screen. The app will use B
 
 Select one or more dice that you want to connect to and tap on "Pair Selected Dice". You do not need to do this every time your run the app, once a die is added to your dice bag the app will connect to it automatically.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-scanning-screen.png" alt="Scanning screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-scanning-screen.png" alt="Scanning screen" width="300"/>
 
 _Scanning screen showing a list of 3 dice with the first one selected and a button at the bottom to pair the selected dice._
 
@@ -66,7 +66,7 @@ The Home screen will also let you activate presets, which are described later in
 
 From this screen you can add, edit, and delete profiles.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profiles-screen.png" alt="Profiles screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-profiles-screen.png" alt="Profiles screen" width="300"/>
 
 _Profiles screen showing a list of 3 different profiles with their name, description and a 3D rendering of a die showing the lighting patterns._
 
@@ -74,7 +74,7 @@ Tap on a profile to edit it, or on the "+" button to create a new one.
 
 To reveal more options such as duplicate or delete a profile, tap on the expand button located on the right side of the profile's name.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profiles-expandable-menu.png" alt="Expanded profile" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-profiles-expandable-menu.png" alt="Expanded profile" width="300"/>
 
 _Expanded profile showing more options, with the expand button pointed out by orange arrows_
 
@@ -82,7 +82,7 @@ _Expanded profile showing more options, with the expand button pointed out by or
 
 A profile defines when and how a dice will light up. It is made of a series of rules. Each rule has a condition (the "When" block) and a series of actions (the "Then" and "And" blocks).
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-profile-editing-screen.png" alt="Profile editing screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-profile-editing-screen.png" alt="Profile editing screen" width="300"/>
 
 _Profile editing screen showing an activate button and a list of rules with a condition and one or more actions._
 
@@ -90,7 +90,7 @@ Anytime something relevant happens (new orientation detected, the die is picked 
 
 The flowchart below shows the steps to get to the first rule with a condition that matches _roll is equal to 15_.
 
-![Event Flowchart](https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/die-event-flowchart.drawio.svg)
+![Event Flowchart](https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/die-event-flowchart.drawio.svg)
 
 _Note: the last condition is "roll is less or equal to 20" but as the condition above is "roll is greater than 1" it will never get triggered for anything greater than 1._
 
@@ -102,7 +102,7 @@ To reveal more options such as move up or down, duplicate or delete a rule, tap 
 
 To save your changes, tap on the check mark at the top right corner of the screen.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-save-button.png" alt="Save button" width="100"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-save-button.png" alt="Save button" width="100"/>
 
 _Save button made of a check mark in a round shape._
 
@@ -112,7 +112,7 @@ To go back to the Profiles screen without saving, tap on the arrow at the top le
 
 A condition describing when to activate the associated series of actions. For example, the condition can be "die is picked up" or "die roll is less than 3".
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-edit-rule-screen.png" alt="Rule editing screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-edit-rule-screen.png" alt="Rule editing screen" width="300"/>
 
 _Edit Rule screen showing a condition and 2 actions._
 
@@ -134,7 +134,7 @@ From this screen you can add, edit, and delete lighting patterns.
 
 A lighting pattern defines how your dice LEDs will light up. There are several types of patterns, each type having its own set of parameters. You can have the die light up with any combination of colors.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-lighting-patterns-screen.png" alt="Lighting Patterns screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-lighting-patterns-screen.png" alt="Lighting Patterns screen" width="300"/>
 
 _Lighting Patterns screen showing a 2 columns list of lighting patterns with their names and a 3D rendering of a die showing the pattern._
 
@@ -146,7 +146,7 @@ To reveal more options such as duplicate or delete a pattern, tap on the expand 
 
 Try out the pattern on your die by tapping the Play button and selecting your die.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-preview-button.jpg" alt="Preview button" width="100"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-preview-button.jpg" alt="Preview button" width="100"/>
 
 _Preview button made of a triangle play shape and a faint die outline._
 
@@ -156,7 +156,7 @@ _Note: previewing a pattern will replace the active profile on the die._
 
 #### Simple Flashes
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-simple-flashes-options.png" alt="Simple Flashes options" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-simple-flashes-options.png" alt="Simple Flashes options" width="300"/>
 
 _Available options for Simple Flashes lighting pattern type._
 
@@ -169,7 +169,7 @@ _Available options for Simple Flashes lighting pattern type._
 
 #### Colorful Rainbow
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-colorful-rainbow-options.png" alt="Colorful Rainbow options" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-colorful-rainbow-options.png" alt="Colorful Rainbow options" width="300"/>
 
 _Available options for Colorful Rainbow lighting pattern type._
 
@@ -181,7 +181,7 @@ _Available options for Colorful Rainbow lighting pattern type._
 
 #### Simple Gradient
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-simple-gradient-options.png" alt="Simple Gradient options" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-simple-gradient-options.png" alt="Simple Gradient options" width="300"/>
 
 _Available options for Simple Gradient lighting pattern type._
 
@@ -191,7 +191,7 @@ _Available options for Simple Gradient lighting pattern type._
 
 #### Color LED Pattern
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-color-led-pattern-options.png" alt="Color LED Pattern options" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-color-led-pattern-options.png" alt="Color LED Pattern options" width="300"/>
 
 _Available options for Color LED Pattern lighting pattern type._
 
@@ -201,7 +201,7 @@ _Available options for Color LED Pattern lighting pattern type._
 
 #### Gradient LED Pattern
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-gradient-led-pattern-options.png" alt="Gradient LED Pattern options" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-gradient-led-pattern-options.png" alt="Gradient LED Pattern options" width="300"/>
 
 _Available options for Gradient LED Pattern lighting pattern type._
 
@@ -216,7 +216,7 @@ From this screen you can add, edit, and delete presets. Presets allow you to qui
 
 This is particularly useful for changing the profiles of multiple dice at once.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-presets-screen.png" alt="Presets screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-presets-screen.png" alt="Presets screen" width="300"/>
 
 _Presets screen showing a list of 2 different presets with their name, description and a 3D rendering of the dice showing the lighting patterns._
 
@@ -228,7 +228,7 @@ To reveal more options such as duplicate or delete a preset, tap on the expand b
 
 Tap on the preset's name or description to edit them.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-preset-editing-screen.png" alt="Preset editing screen" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-preset-editing-screen.png" alt="Preset editing screen" width="300"/>
 
 _Preset editing screen showing a list of "die / profile" items and "+" button._
 
@@ -245,13 +245,13 @@ To go back to the Presets screen without saving, tap on the arrow at the top lef
 To activate a preset, go to the home screen and tap on a preset.
 
 The preset will display a red wired rendering for any die it cannot connect to:  
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-missing-die.png" alt="Missing die rendering" width="100"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-missing-die.png" alt="Missing die rendering" width="100"/>
 
 _Red wireframe 3D rendering of a D20._
 
 # Menu
 
-<img src="https://github.com/GameWithPixels/PixelsApp/blob/master/Screenshots/tuto-hamburger-menu.png" alt="Menu items" width="200"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-hamburger-menu.png" alt="Menu items" width="200"/>
 
 _Menu showing a list of options such as LED Pattern and Audio Clips. The app version is displayed at the bottom._
 

@@ -261,7 +261,12 @@ The menu gives access to a few more options. The app version is also shown at th
 
 From this screen you can add, edit, and delete LED patterns.
 
-You can import LES patterns from an image, with each line of the image showing how the corresponding LED will light up over time.
+You can import LED patterns from an image, with each line of the image showing how the corresponding LED will light up over time.
+
+An image should be designed assuming the die has its higher face number up.
+In that case the bottom line of the image is for face 1, second line from bottom for face 2, etc.
+
+Note that for a D10, face 0 should be treated has a 10.
 
 The image needs to be in PNG format, have no more than 20 pixels in height and 2000 pixels in width.
 

@@ -15,6 +15,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Preset](#edit-a-preset)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Activate A Preset](#activate-a-preset)  
 [Menu](#menu)  
+&nbsp;&nbsp;&nbsp;&nbsp;[LED Patterns](#led-patterns)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Audio Clips](#audio-clips)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Import JSON Patterns](#import-json-patterns)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Export Logs](#export-logs)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Restore Default Settings](#restore-default-settings)  
 [Thesaurus](#thesaurus)  
 
 ***
@@ -265,6 +270,11 @@ You can import LED patterns from an image, with each line of the image showing h
 
 An image should be designed assuming the die has its higher face number up.
 In that case the bottom line of the image is for face 1, second line from bottom for face 2, etc.
+
+Here is an example file for D20 LED Pattern:    
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/led-pattern-example.png" alt="LED Pattern Example" width="300"/>
+
+_Colorful image pattern with 20 lines and 400 rows._
 
 Note that for a D10, face 0 should be treated has a 10.
 

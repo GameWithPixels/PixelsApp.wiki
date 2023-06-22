@@ -8,16 +8,18 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Profile](#edit-a-profile)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Rule](#edit-a-rule)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Activate A Profile](#activate-a-profile)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Patterns Screen](#patterns-screen)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Animations Screen](#animations-screen)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Previewing On Die](#previewing-on-die)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Lighting Pattern Types](#lighting-pattern-types)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Presets Screen](#presets-screen)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Edit A Preset](#edit-a-preset)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Activate A Preset](#activate-a-preset)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Animation Types](#animations-types)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Simple Flashes](#simple-flashes)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Colorful Rainbow](#colorful-rainbow)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Gradient](#gradient)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Color Design](#color-design)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Gradient With Greyscale Design](#gradient-with-greyscale-design)  
 [Menu](#menu)  
-&nbsp;&nbsp;&nbsp;&nbsp;[LED Patterns](#led-patterns)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Designs](#designs)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Audio Clips](#audio-clips)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Import JSON Patterns](#import-json-patterns)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Import JSON Animation](#import-json-animation)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Export Logs](#export-logs)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Restore Default Settings](#restore-default-settings)  
 [Thesaurus](#thesaurus)  
@@ -59,7 +61,7 @@ If no die appears, please check the following:
 
 # Customize Your Dice
 
-The app comes with several predefined lighting patterns. You may start to use them right away or create new ones.
+The app comes with several predefined animations. You may start to use them right away or create new ones.
 
 ## Home Screen
 
@@ -73,7 +75,7 @@ From this screen you can add, edit, and delete profiles.
 
 <img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-profiles-screen.png" alt="Profiles screen" width="300"/>
 
-_Profiles screen showing a list of 3 different profiles with their name, description and a 3D rendering of a die showing the lighting patterns._
+_Profiles screen showing a list of 3 different profiles with their name, description and a 3D rendering of a die playing the animation._
 
 Tap on a profile to edit it, or on the "+" button to create a new one.
 
@@ -121,7 +123,7 @@ A condition describing when to activate the associated series of actions. For ex
 
 _Edit Rule screen showing a condition and 2 actions._
 
-Each action will either play a lighting pattern or an audio clip. Optionally for lighting patterns, you may specify on which face the lighting pattern should play and how many times it will do so.
+Each action will either play an animation or an audio clip. Optionally for animations, you may specify on which face it should play.
 
 To save your changes, tap on the check mark at the top right corner of the screen.
 
@@ -133,37 +135,37 @@ To activate a profile on a die, go to the home screen, tap on a profile and sele
 
 _Note: after modifying a profile on the app, you will need to re-activate it on your dice to synchronize the changes._
 
-## Patterns Screen
+## Animations Screen
 
-From this screen you can add, edit, and delete lighting patterns.
+_This feature was previously named Pattern, screenshots haven't been updated._
 
-A lighting pattern defines how your dice LEDs will light up. There are several types of patterns, each type having its own set of parameters. You can have the die light up with any combination of colors.
+From this screen you can add, edit, and delete animations.
 
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-lighting-patterns-screen.png" alt="Lighting Patterns screen" width="300"/>
+An animation defines how your dice LEDs will light up. There are several types of animations, each type having its own set of parameters. You can have the die light up with any combination of colors.
 
-_Lighting Patterns screen showing a 2 columns list of lighting patterns with their names and a 3D rendering of a die showing the pattern._
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-lighting-patterns-screen.png" alt="Animations screen" width="300"/>
 
-Tap on a pattern to edit it, or on the "+" button to create a new one.
+_Animations screen showing a 2 columns list of animations with their names and a 3D rendering of a die playing the animation._
 
-To reveal more options such as duplicate or delete a pattern, tap on the expand button located on the right side of the pattern's name.
+Tap on an animation to edit it, or on the "+" button to create a new one.
+
+To reveal more options such as duplicate or delete an animation, tap on the expand button located on the right side of the animation's name.
 
 ### Previewing On Die
 
-Try out the pattern on your die by tapping the Play button and selecting your die.
+Try out the animation on your die by tapping the Play button and selecting your die.
 
 <img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-preview-button.jpg" alt="Preview button" width="100"/>
 
 _Preview button made of a triangle play shape and a faint die outline._
 
-_Note: previewing a pattern will replace the active profile on the die._
-
-### Lighting Pattern Types
+### Animation Types
 
 #### Simple Flashes
 
 <img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-simple-flashes-options.png" alt="Simple Flashes options" width="300"/>
 
-_Available options for Simple Flashes lighting pattern type._
+_Available options:_
 
 - Duration: number of seconds the effect will play
 - Face Mask: the numbers that will light up
@@ -176,7 +178,7 @@ _Available options for Simple Flashes lighting pattern type._
 
 <img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-colorful-rainbow-options.png" alt="Colorful Rainbow options" width="300"/>
 
-_Available options for Colorful Rainbow lighting pattern type._
+_Available options:_
 
 - Duration: number of seconds the effect will play
 - Face Mask: the numbers that will light up
@@ -184,97 +186,62 @@ _Available options for Colorful Rainbow lighting pattern type._
 - Fading Sharpness: low value will make the LEDs transition quickly from off to lit up, high value will make them light up slowly
 - Traveling order: makes the rainbow to start with a different color on each LED
 
-#### Simple Gradient
+#### Gradient
 
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-simple-gradient-options.png" alt="Simple Gradient options" width="300"/>
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-simple-gradient-options.png" alt="Gradient options" width="300"/>
 
-_Available options for Simple Gradient lighting pattern type._
+_Available options:_
 
 - Duration: number of seconds the effect will play
 - Face Mask: the numbers that will light up
 - Gradient: list of custom selected colors that will be played one after another
 
-#### Color LED Pattern
+#### Color Design
 
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-color-led-pattern-options.png" alt="Color LED Pattern options" width="300"/>
+_This feature was previously named Color LED Pattern, screenshots haven't been updated._
 
-_Available options for Color LED Pattern lighting pattern type._
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-color-led-pattern-options.png" alt="Color Design options" width="300"/>
 
-- Duration: number of seconds the effect will play
-- LED Pattern: visual description of how to light up each individual LED over time (each line of the image shows the color of a LED over time)
-- Traveling Order: makes the LED pattern to start at a different position on each LED
-
-#### Gradient LED Pattern
-
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-gradient-led-pattern-options.png" alt="Gradient LED Pattern options" width="300"/>
-
-_Available options for Gradient LED Pattern lighting pattern type._
+_Available options:_
 
 - Duration: number of seconds the effect will play
-- LED Pattern: visual description of the brightness for each individual LED over time (each line of the image shows the brightness of a LED over time)
+- Color Design: visual description of how to light up each individual LED over time (each line of the image shows the color of a LED over time)
+- Traveling Order: makes the design to start at a different position on each LED
+
+#### Gradient With Greyscale Design
+
+_This feature was previously named Gradient LED Pattern, screenshots haven't been updated._
+
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-gradient-led-pattern-options.png" alt="Gradient With Greyscale Design options" width="300"/>
+
+_Available options:_
+
+- Duration: number of seconds the effect will play
+- Greyscale Design: visual description of the brightness for each individual LED over time (each line of the image shows the brightness of a LED over time)
 - Gradient: list of custom selected colors that will be played one after another
 - Override color based on face: the color will depend on the face that is up
-
-## Presets Screen
-
-From this screen you can add, edit, and delete presets. Presets allow you to quickly activate a selection of profiles on your dice. A preset is a list of "die / profile" associations.
-
-This is particularly useful for changing the profiles of multiple dice at once.
-
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-presets-screen.png" alt="Presets screen" width="300"/>
-
-_Presets screen showing a list of 2 different presets with their name, description and a 3D rendering of the dice showing the lighting patterns._
-
-Tap on a preset to edit it, or on the "+" button to create a new one.
-
-To reveal more options such as duplicate or delete a preset, tap on the expand button located on the right side of the preset's name.
-
-## Edit A Preset
-
-Tap on the preset's name or description to edit them.
-
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-preset-editing-screen.png" alt="Preset editing screen" width="300"/>
-
-_Preset editing screen showing a list of "die / profile" items and "+" button._
-
-Tap on any die name or profile name to change them, or on the "x" button to remove a line.
-
-Tap the "+" button to add a new "die / profile" association.
-
-To save your changes, tap on the check mark at the top right corner of the screen.
-
-To go back to the Presets screen without saving, tap on the arrow at the top left corner of the screen.
-
-## Activate A Preset
-
-To activate a preset, go to the home screen and tap on a preset.
-
-The preset will display a red wired rendering for any die it cannot connect to:  
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-missing-die.png" alt="Missing die rendering" width="100"/>
-
-_Red wireframe 3D rendering of a D20._
 
 # Menu
 
 <img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/tuto-hamburger-menu.png" alt="Menu items" width="200"/>
 
-_Menu showing a list of options such as LED Pattern and Audio Clips. The app version is displayed at the bottom._
+_Menu showing a list of options such as Designs and Audio Clips. The app version is displayed at the bottom._
 
 The menu gives access to a few more options. The app version is also shown at the bottom right corner.
 
-## LED Patterns
+## Designs
 
-From this screen you can add, edit, and delete LED patterns.
+From this screen you can add, edit, and delete color designs.
 
-You can import LED patterns from an image, with each line of the image showing how the corresponding LED will light up over time.
+You can import color designs from an image, with each line of the image showing how the corresponding LED will light up over time.
 
 An image should be designed assuming the die has its higher face number up.
 In that case the bottom line of the image is for face 1, second line from bottom for face 2, etc.
 
-Here is an example file for D20 LED Pattern:    
-<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/led-pattern-example.png" alt="LED Pattern Example" width="300"/>
+Here is an example file for D20 color design:    
+<img src="https://github.com/GameWithPixels/PixelsApp/raw/main/Screenshots/led-pattern-example.png" alt="Color Design Example" width="300"/>
 
-_Colorful image pattern with 20 lines and 400 rows._
+_Colorful image of design with 20 lines and 400 rows._
 
 Note that for a D10, face 0 should be treated has a 10.
 
@@ -288,9 +255,9 @@ You can import your own files, supported format are Wave, Mp3  and Ogg Vorbis.
 
 _Note: to hear audio be sure that your phone is not on silent mode._
 
-## Import JSON Patterns
+## Import JSON Animation
 
-This lets you import your own lighting patterns from a JSON file. This is only for people who are familiar with both the JSON format and the data structure of lighting patterns.
+This lets you import your own animation(s) from a JSON file. This is only for people who are familiar with both the JSON format and the data structure of animations.
 
 ## Export Logs
 
@@ -298,20 +265,20 @@ Use this option whenever you encounter a problem that you want to report to the 
 
 ## Restore Default Settings
 
-Restore the app to its original settings. All modifications to profiles, patterns, presets, etc. will be lost!
+Restore the app to its original settings. All modifications to profiles and animations will be lost!
 
 # Thesaurus
 
 * Dice Bag:  
   _All dice paired with the application._
 
-  * Lighting Pattern:  
+  * Animation:  
     _Description of how the dice LED should light up._
 
-    * Simple Gradient:  
+    * Gradient:  
       _Custom list of colors that will be played one after the other._
 
-    * Color and Gradient LED Pattern:  
+    * Color and Greyscale Designs:
       _Images used to describe how each LED will light up over time. Each line represents a LED._
 
 * Profile:  
@@ -322,7 +289,7 @@ Restore the app to its original settings. All modifications to profiles, pattern
     _The condition describes for which event the actions should be triggered._
 
   * Action:  
-    _A lighting pattern or an audio clip to play._
+    _An animation or an audio clip to play._
 
   * Audio clip:  
     _A sound played by the app._

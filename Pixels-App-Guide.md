@@ -26,6 +26,10 @@
 
 ***
 
+> [!WARNING]  
+> This is the guide for the legacy Pixels App that was developed at the time of the Kickstarter campaign.
+> It is not supported any longer but concepts such as Profile, Rule and Animation remain relevant.
+
 # Get Started
 
 The official Pixels app that lets you connect to your Pixels electronic dice.
